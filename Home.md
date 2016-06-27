@@ -8,3 +8,7 @@
 * Block Placer
 * Repeat Block
 * _Magic Block Slab_
+
+## Items
+* Magic Shard
+* Coins
